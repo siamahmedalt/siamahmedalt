@@ -20,7 +20,7 @@
 - 💬 Ask me about **Laravel, REST APIs, Spring Boot, MongoDB**
 - ⚡ Fun fact: I enjoy turning messy requirements into clean, working systems
 
-### 🛠️ Tech stack
+### 🛠️Tech stack, I pretend to know
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=laravel,php,js,html,css,tailwind,bootstrap&theme=dark" alt="web stack" /><br/>
