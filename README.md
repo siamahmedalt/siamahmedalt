@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/siamahmedalt">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-stack+Software+Engineer;Laravel+%2B+JavaScript+web+apps;Sprint+%2BBoot+Java+web+apps;REST+APIs+with+Spring+Boot+(Java);Data+modelling+with+MongoDB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-stack+Software+Engineer;Laravel+%2B+JavaScript+web+apps;Sprint%2BBoot+Java+web+apps;REST+APIs+with+Spring+Boot+(Java);Data+modelling+with+MongoDB" alt="Typing SVG" />
   </a>
 </p>
 
