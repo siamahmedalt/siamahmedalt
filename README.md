@@ -1,16 +1,72 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Siam Ahmed</h1>
+<h3 align="center">Software Engineer · Laravel · JavaScript · MongoDB · Spring Boot</h3>
 
-<!--
-**siamahmedalt/siamahmedalt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/siamahmedalt">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-stack+Software+Engineer;Laravel+%2B+JavaScript+web+apps;REST+APIs+with+Spring+Boot+(Java);Data+modelling+with+MongoDB" alt="Typing SVG" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=siamahmedalt&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧑‍💻 About me
+
+- 🌱 Sharpening my skills in **Spring Boot microservices** and **MongoDB** data design
+- 🛠️ I build backends and full-stack web apps with **Laravel**, **JavaScript** and **Spring Boot**, **Java**
+- 💬 Ask me about **Laravel, REST APIs, Spring Boot, MongoDB**
+- ⚡ Fun fact: I enjoy turning messy requirements into clean, working systems
+
+### 🛠️ Tech stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=laravel,php,js,html,css,tailwind,bootstrap&theme=dark" alt="web stack" /><br/>
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,gradle&theme=dark" alt="java stack" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,docker,postman,vscode,idea&theme=dark" alt="tools" />
+</p>
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=siamahmedalt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siamahmedalt&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=siamahmedalt&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siamahmedalt&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+</p>
+
+### 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siamahmedalt/siamahmedalt/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/siamahmedalt/siamahmedalt/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+### 📂 My repositories
+
+<!-- Auto-sorted by most recent push. Refreshed every 6 hours by .github/workflows/repos.yml -->
+<!--START_SECTION:repos-->
+_Run the "Update repository list" workflow once to fill this in._
+<!--END_SECTION:repos-->
+
+### ⚡ Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+### 🤝 Connect with me
+
+<p align="left">
+  <a href="https://github.com/siamahmedalt"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
