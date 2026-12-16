@@ -56,7 +56,13 @@
 
 <!-- Auto-sorted by most recent push. Refreshed every 6 hours by .github/workflows/repos.yml -->
 <!--START_SECTION:repos-->
-_Run the "Update repository list" workflow once to fill this in._
+| Repository | Description | Language | Stars | Last update |
+|---|---|---|---|---|
+| [BankNoteGuard](https://github.com/siamahmedalt/BankNoteGuard) | — | Jupyter Notebook | ⭐ 0 | 2026-11-26 |
+| [ARS-module5](https://github.com/siamahmedalt/ARS-module5) | Fees & Admin/Reporting | JavaScript | ⭐ 0 | 2026-11-03 |
+| [CSE420](https://github.com/siamahmedalt/CSE420) | CSE420 | C++ | ⭐ 0 | 2026-09-06 |
+| [CSE489-Mobile-programming](https://github.com/siamahmedalt/CSE489-Mobile-programming) | Mobile programming | — | ⭐ 0 | 2026-08-05 |
+| [Educational-Resource-Management-Website](https://github.com/siamahmedalt/Educational-Resource-Management-Website) | A lightweight web platform for managing educational resources, including courses, notes, assignments, and announcements. Designed for admins, teachers, and students to improve organization, communication, and accessibility. | — | ⭐ 0 | 2025-11-23 |
 <!--END_SECTION:repos-->
 
 ### ⚡ Recent activity
