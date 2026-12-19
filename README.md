@@ -58,6 +58,8 @@
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Stars | Last update |
 |---|---|---|---|---|
+| [aproject](https://github.com/siamahmedalt/aproject) | — | JavaScript | ⭐ 0 | 2026-12-19 |
+| [secrectproject](https://github.com/siamahmedalt/secrectproject) | — | — | ⭐ 0 | 2026-12-19 |
 | [Capstone-400-B-AKA-AI-ML-model-camparison](https://github.com/siamahmedalt/Capstone-400-B-AKA-AI-ML-model-camparison) | — | — | ⭐ 0 | 2026-12-16 |
 | [BankNoteGuard](https://github.com/siamahmedalt/BankNoteGuard) | — | Jupyter Notebook | ⭐ 0 | 2026-11-26 |
 | [ARS-module5](https://github.com/siamahmedalt/ARS-module5) | Fees & Admin/Reporting | JavaScript | ⭐ 0 | 2026-11-03 |
