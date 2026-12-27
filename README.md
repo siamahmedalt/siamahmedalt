@@ -58,6 +58,9 @@
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Stars | Last update |
 |---|---|---|---|---|
+| [PenaltyBlitz3D](https://github.com/siamahmedalt/PenaltyBlitz3D) | — | C++ | ⭐ 0 | 2026-12-27 |
+| [KeyloggerDefender](https://github.com/siamahmedalt/KeyloggerDefender) | — | Python | ⭐ 0 | 2026-12-27 |
+| [keyloggers](https://github.com/siamahmedalt/keyloggers) | Keyloggers is project for recording key typed inside  a box in an edge device and this simple software is develop for academic purpose. | Python | ⭐ 0 | 2026-12-27 |
 | [aproject](https://github.com/siamahmedalt/aproject) | — | JavaScript | ⭐ 0 | 2026-12-19 |
 | [secrectproject](https://github.com/siamahmedalt/secrectproject) | — | — | ⭐ 0 | 2026-12-19 |
 | [Capstone-400-B-AKA-AI-ML-model-camparison](https://github.com/siamahmedalt/Capstone-400-B-AKA-AI-ML-model-camparison) | — | — | ⭐ 0 | 2026-12-16 |
@@ -65,7 +68,6 @@
 | [ARS-module5](https://github.com/siamahmedalt/ARS-module5) | Fees & Admin/Reporting | JavaScript | ⭐ 0 | 2026-11-03 |
 | [CSE420](https://github.com/siamahmedalt/CSE420) | CSE420 | C++ | ⭐ 0 | 2026-09-06 |
 | [CSE489-Mobile-programming](https://github.com/siamahmedalt/CSE489-Mobile-programming) | Mobile programming | — | ⭐ 0 | 2026-08-05 |
-| [Educational-Resource-Management-Website](https://github.com/siamahmedalt/Educational-Resource-Management-Website) | A lightweight web platform for managing educational resources, including courses, notes, assignments, and announcements. Designed for admins, teachers, and students to improve organization, communication, and accessibility. | — | ⭐ 0 | 2025-11-23 |
 <!--END_SECTION:repos-->
 
 ### ⚡ Recent activity
